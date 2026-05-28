@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>Туристический портал о Сочи «Сочи по плану»</title>
+        <meta name="description" content='Гостиницы, рестораны, экскурсии, горящие туры, билеты на мероприятия, достопримечательности, а также трансфер в городе Сочи и многие другие услуги вы сможете найти на нашем сайте «Сочи по плану».'/>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0dacd9">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+<!--    <link rel="preload" href="//xn--80apjjbbgbn2a0b.xn--p1ai/spp17/fonts/hinted-PFDinDisplayPro-Thin.woff" as="font" type="font/woff" crossorigin="">-->
+<!--    <link rel="preload" href="//xn--80apjjbbgbn2a0b.xn--p1ai/spp17/fonts/hinted-PFDinDisplayPro-Bold.woff" as="font" type="font/woff" crossorigin="">-->
+<!--    <link rel="preload" href="//xn--80apjjbbgbn2a0b.xn--p1ai/spp17/fonts/hinted-PFDinDisplayPro-Regular.woff" as="font" type="font/woff" crossorigin="">-->
+<!--    <link rel="preload" href="//xn--80apjjbbgbn2a0b.xn--p1ai/spp17/fonts/font29.woff2" as="font" type="font/woff2" crossorigin="">-->
+    <!-- <script src="/assets/dist/js/page_top.min.js"></script> -->
+        <style>
+        .center {
+            width: 1280px;
+            margin: 0px auto;
+            position: relative;
+            padding: 0px 30px;
+            box-sizing: border-box;
+        }
+        .title h1 {
+            font-weight: 400;
+            margin: 0;
+        }
+        #container {
+            position: relative;
+            max-width: 1920px;
+            margin: 0 auto;
+        }
+        #top_wrapper{
+            background-size: cover;
+            margin-bottom: 35px;
+        }
+
+        #top_wrapper2{
+            margin-bottom: 35px;
+        }
+
+        .top{
+            position: relative;
+        }
+
+        .top_inner {
+            background: url("/spp17/images/tbg1.png") 0 0 repeat;
+            position: relative;
+
+        }
+        .top_inner .center {
+            line-height:normal !important;
+            box-sizing: content-box !important;
+            font-family: "PF DinDisplay Pro" !important;
+        }
+        #top_wrapper2 .top_inner{
+            background: url("/spp17/images/tbg5.png") 0 0 repeat;
+        }
+
+        .top_inner .logo{
+            display: inline-block;
+            vertical-align: top;
+            margin: 10px 10px 10px 0;
+            padding-right: 20px;
+            border-right: 1px solid #6592ac;
+        }
+
+        .top_inner .title{
+            display: inline-block;
+            vertical-align: top;
+            margin: 4px 0;
+        }
+
+        .top_inner .title span {
+            font-size: 30px;
+            text-transform: uppercase;
+            color: #c3f13e;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .top_inner .title .menu{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .top_inner .title .menu li{
+            display: inline-block;
+            vertical-align: top;
+            margin-right: 15px;
+        }
+
+        .top_inner .title .menu li a{
+            font-size: 15px;
+            color: #fff;
+            font-weight: 100;
+        }
+
+        .top_inner .rightblock{
+            float: right;
+            padding-top: 25px;
+        }
+
+        .top_inner .rightblock .profile{
+            position: absolute;
+            left: 0;
+            bottom: 0;
+        }
+
+        .top_inner .rightblock .profile a {
+            font-style: normal;
+            text-decoration: none;
+            display: inline-flex;
+        }
+        .social a {
+            text-decoration: none;
+            height: 16px !important;
+        }
+        .img_login {
+            line-height: 20px;
+            font-size: 20px;
+            height: 20px;
+        }
+        .img_svg_header {
+            color: rgb(255, 255, 255);
+        }
+        .img_svg {
+            font-family: "SVGFont 1";
+            font-style: normal;
+        }
+        .img_login::before {
+            content: "\f021";
+        }
+        .img_ok::before {
+            content: "\f019";
+        }
+        .img_vk::before {
+            content: "\f043";
+        }
+        .img_inst::before {
+            content: "\f013";
+        }
+        .img_fb::before {
+            content: "\f006";
+        }
+        .social a > img {
+            height: 16px !important;
+        }
+        svg:not(:root) {
+            overflow: hidden;
+        }
+        .btn, button {
+            cursor: pointer;
+            height: 29px;
+            padding: 0px 10px;
+            background-color: rgb(161, 195, 60);
+            color: rgb(255, 255, 255);
+            font-size: 17px;
+            border: medium none;
+            box-sizing: border-box;
+            display: inline-block;
+        }
+        .bottommenu ul li, .topmenu ul li {
+            font-size: 18px;
+            color: grey;
+        }
+        #block-search-inner-mobile {
+            display: none;
+        }
+        #block-search-inner, #block-search-inner-mobile {
+            background-color: rgb(161, 195, 60);
+            width: 100%;
+            box-sizing: border-box;
+            position: relative;
+            border-top: 1px solid rgb(48, 111, 169);
+        }
+        .tl-container-inner, .tl-container-inner-mobile {
+            padding: 0px 25px;
+            max-width: 1230px;
+            margin: 0px auto;
+        }
+        .header_graffic {
+            color: rgb(255, 255, 255);
+            top: 7px;
+            right: 12px;
+            opacity: 0.85;
+        }
+        .header_graffic a {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+        }
+        .top_inner .rightblock .profile a span{
+            font-size: 16px;
+            line-height: 20px;
+            color: #fff;
+            height: 20px;
+            display: block;
+            float: right;
+            padding-left: 5px;
+        }
+        .top_inner .rightblock .profile a:hover span {
+            text-decoration: underline;
+        }
+
+        .top_inner .rightblock .social{
+            display: inline-block;
+            vertical-align: bottom;
+            font-size: 14px;
+            color: #fff;
+            font-weight: 100;
+            text-align: right;
+            margin-bottom: 5px;
+        }
+
+        .top_inner .rightblock .social>span{
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .top_inner .rightblock .social a{
+            display: inline-block;
+            vertical-align: middle;
+            margin: 0 3px;
+        }
+
+        .topmenu{
+            background-color: #a1c33c;
+            margin-bottom: 12px;
+            z-index:9998;
+            width:100%;
+        }
+
+        .topmenu .burger{
+            display: none;
+        }
+
+        .topmenu ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: table;
+            width: 100%;
+        }
+
+        .topmenu ul li{
+            display: table-cell;
+            vertical-align: middle;
+            text-align: center;
+        }
+
+        .topmenu ul li.active, .topmenu ul li:hover{
+            background: url("/spp17/images/active.png") center bottom no-repeat;
+            background-size: 100% 100%;
+        }
+
+        .topmenu ul li:last-child a{
+            border-right: none;
+        }
+
+        .topmenu ul li a{
+            font-size: 18px;
+            color: #fffefe;
+            text-decoration: none;
+            display: block;
+            margin: 8px 0;
+            border-right: 1px solid #8eb41e;
+        }
+
+        .topforms{
+            text-align: center;
+            position: relative;
+        }
+
+        .topforms .favorites:hover{
+            opacity: 0.8;
+        }
+        .topforms .favorites{
+            display: inline-block;
+            vertical-align: top;
+            padding :1px 10px;
+            height: 37px;
+            border: 1px solid #fff;
+            font-size: 20px;
+            text-decoration: none;
+            color: #fff;
+            margin: 0 9px;
+            background: url("/spp17/images/tbg1.png") 0 0 repeat;
+        }
+
+        .topforms .favorites img{
+            display: inline-block;
+        }
+
+        .topforms .last:hover{
+            opacity: 0.8;
+        }
+        .topforms .last{
+            display: inline-block;
+            vertical-align: top;
+            padding :1px 10px;
+            height: 37px;
+            border: 1px solid #fff;
+            font-size: 20px;
+            text-decoration: none;
+            color: #fff;
+            margin: 0 9px;
+            background: url("/spp17/images/tbg1.png") 0 0 repeat;
+        }
+
+        .topforms .newsearch{
+            display: inline-block;
+            vertical-align: top;
+            padding :5px 10px;
+            border: 1px solid #fff;
+            font-size: 20px;
+            text-decoration: none;
+            color: #fff;
+            margin: 0 9px;
+            background: url("/spp17/images/tbg1.png") 0 0 repeat;
+        }
+
+        .topforms .newsearch:hover{
+            opacity: 0.8;
+        }
+
+        .topforms .search_wrapper{
+            max-width: 100%;
+            display: inline-block;
+            vertical-align: top;
+            padding :0;
+            border: 1px solid #fff;
+            font-size: 20px;
+            text-decoration: none;
+            color: #fff;
+            margin: 0 9px;
+            background: url("/spp17/images/tbg2.png") 0 0 repeat;
+            text-align: left;
+        }
+
+        .topforms .search_wrapper input[type=text]{
+            width: 250px;
+            height: 34px;
+            box-sizing: border-box;
+            padding: 0 10px 0 40px;
+            background: none;
+            color: #fff;
+            border: none;
+            font-size: 18px;
+        }
+
+        .topforms .search_wrapper input[type=text]::-webkit-input-placeholder {color:#fff;}
+        .topforms .search_wrapper input[type=text]::-moz-placeholder          {color:#fff;}/* Firefox 19+ */
+        .topforms .search_wrapper input[type=text]:-moz-placeholder           {color:#fff;}/* Firefox 18- */
+        .topforms .search_wrapper input[type=text]:-ms-input-placeholder      {color:#fff;}
+
+
+        #top_wrapper2 .topforms .search_wrapper{
+            width: 375px;
+            max-width: 100%;
+            display: inline-block;
+            vertical-align: top;
+            padding :0;
+            border: 1px solid #828282;
+            font-size: 20px;
+            text-decoration: none;
+            color: #828282;
+            margin: 0 9px;
+            background: none;
+            text-align: left;
+        }
+
+        #top_wrapper2 .topforms .search_wrapper input[type=text]{
+            width: 250px;
+            height: 34px;
+            box-sizing: border-box;
+            padding: 0 10px 0 40px;
+            color: #828282;
+            border: none;
+            font-size: 18px;
+        }
+
+        #top_wrapper2 .topforms .search_wrapper input[type=text]::-webkit-input-placeholder {color:#828282;}
+        #top_wrapper2 .topforms .search_wrapper input[type=text]::-moz-placeholder          {color:#828282;}/* Firefox 19+ */
+        #top_wrapper2 .topforms .search_wrapper input[type=text]:-moz-placeholder           {color:#828282;}/* Firefox 18- */
+        #top_wrapper2 .topforms .search_wrapper input[type=text]:-ms-input-placeholder      {color:#828282;}
+
+        .topforms .search_wrapper button{
+            float: right;
+            height: 34px;
+            background: url("/spp17/images/tbg1.png") 0 0 repeat;
+            color: #fff;
+            border-left: 1px solid #fff;
+            padding: 0 20px;
+        }
+
+        .center_text{
+            color: #fff;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            text-transform: uppercase;
+            position: relative;
+            padding: 200px 0 130px 0;
+        }
+
+        .center_text img{
+            display: inline-block;
+        }
+
+        .center_text a{
+            font-size: 18px;
+            text-transform: none;
+            color: #fff;
+            font-weight: 100;
+        }
+
+        .second_menu{
+            text-align: center;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .second_menu ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .second_menu ul li{
+            display: inline-block;
+            vertical-align: top;
+            margin-right: 0px;
+            position: relative;
+            width: 145px;
+        }
+
+        .second_menu ul li>a{
+            display: block;
+            left: 0;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            background: url("/spp17/images/tbg1.png") 0 0 repeat;
+            text-align: center;
+            color: #fff;
+            text-transform: uppercase;
+            font-size: 20px;
+            font-weight: 100;
+            text-decoration: none;
+            min-height: 125px;
+            padding: 10px 0;
+            box-sizing: border-box;
+        }
+
+        .second_menu ul li>a:after{
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            right: 0;
+            background: url("/spp17/images/tbg1.png") 0 0 repeat;
+            height: 1px;
+
+        }
+
+        .second_menu ul li>a>span:nth-child(1){
+            display: block;
+            overflow: hidden;
+            height: 57px;
+        }
+
+
+        .second_menu ul li>a:hover>span:nth-child(1) img{
+            position: relative;
+            top: -57px;
+        }
+
+        .second_menu ul li>a:hover{
+            color: #a1c33c;
+        }
+        .popup_login_modal {
+            width: 100%;
+            height: 100%;
+        }
+        .popup_login_modal_form {
+            position: fixed;
+            background: white;
+            color: #306fa9;
+            margin: auto;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            max-width: 500px;
+            max-height: 400px;
+            border-radius: 5px;
+            border: 2px solid #306fa9;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+        .popup_login_modal_form_button {
+            width: 210px;
+            position: absolute;
+            bottom: 100px;
+            right: 0;
+            left: 0;
+            margin: auto;
+        }
+        .popup_login_modal_form .close_popup_login {
+            color:rgb(48, 111, 169);
+            right: 10px;
+            text-decoration:none;
+        }
+        .popup_login_modal_form .auth_popup_login {
+            right: 10px;
+            text-decoration:none;
+            font-family: 'Rubik',Arial,sans-serif;
+            font-size: 12px;
+            font-weight: normal;
+            font-style: normal;
+            text-transform: uppercase;
+            border-radius: 0;
+            color: #ffffff;
+            height: 40px;
+            background-color: #306fa9;
+            background-image: -webkit-linear-gradient(bottom, #306fa9, #306fa9);
+            background-image: linear-gradient(to top, #306fa9, #306fa9);
+            padding: 12px 20px;
+            cursor: pointer;
+            white-space: normal;
+            width: 100px;
+            display: inline-block;
+            text-align: center;
+        }
+        .popup_login_modal_form_button .close_popup_login {
+            display: inline-block;
+            text-align: center;
+            right: 10px;
+            text-decoration:none;
+            font-family: 'Rubik',Arial,sans-serif;
+            font-size: 12px;
+            font-weight: normal;
+            font-style: normal;
+            text-transform: uppercase;
+            border-radius: 0;
+            color: #ffffff;
+            height: 40px;
+            background-color: #306fa9;
+            background-image: -webkit-linear-gradient(bottom, #306fa9, #306fa9);
+            background-image: linear-gradient(to top, #306fa9, #306fa9);
+            padding: 12px 20px !important;
+            cursor: pointer;
+            white-space: normal;
+            position: initial;
+            width: 100px;
+        }
+        .popup_login_modal_form_title {
+            display: block;
+            position: absolute;
+            text-align: center;
+            width: 200px;
+            font-size: 24px;
+            top: 30px;
+            color: #306fa9;
+            left: 0;
+            right: 0;
+            margin: auto;
+        }
+        .popup_login_modal_form_login {
+            top: 90px;
+        }
+        .popup_login_modal_form_err_login {
+            top: 145px;
+        }
+        .popup_login_modal_form_pass {
+            top: 170px;
+        }
+        .popup_login_modal_form_err_pass {
+            top: 225px;
+        }
+        .errors {
+            color: red;
+            font-size: 10px;
+            line-height: 9px;
+        }
+        .popup_login_modal_form_login,
+        .popup_login_modal_form_pass,
+        .popup_login_modal_form_err_login,
+        .popup_login_modal_form_err_pass {
+            position: absolute;
+            margin: auto;
+            left: 0;
+            right: 0;
+            width: 400px;
+        }
+        .popup_login_modal_form_login input,
+        .popup_login_modal_form_pass input{
+            padding: 10px;
+            height: 35px;
+        }
+        .popup_login_modal_form_links {
+            bottom: 70px;
+            position: absolute;
+            left: 0;
+            right: 0;
+            margin: auto;
+            /* width: 195px; */
+            text-align: center;
+        }
+        .popup_login_modal_form_links a {
+            color: #0a62b3;
+        }
+        .popup_login_modal {
+            display: none;
+            background: url("/spp17/images/tbg5.png") top left repeat;
+            padding: 20px;
+            position: absolute;
+            z-index: 9999;
+        }
+
+        .popup_login_modal .close_popup_login {
+            position: absolute;
+            right: 5px;
+            top: -4px;
+            color: #fff;
+            font-size: 20px;
+        }
+
+        .popup_login_modal .close_popup_login:hover {
+            text-decoration: none;
+        }
+
+        .popup_login_modal a{
+            font-size: 15px;
+            color: #fff;
+            font-weight: 100;
+        }
+        .popup_login_modal_social {
+            margin: 5px auto;
+        }
+        .popup_login_modal_social__vk {
+            margin-left: -1px;
+        }
+        @media all and (max-width: 1280px) {
+            .center {
+                padding: 0 10px;
+                max-width: 100%;
+                min-width: 300px;
+            }
+        }
+        @media all and (max-width: 1110px) {
+            .topmenu ul {
+                display: block;
+                width: 100%;
+                text-align: center;
+            }
+            .topmenu ul li {
+                display: inline-block;
+                vertical-align: middle;
+                text-align: center;
+                padding: 0 10px;
+            }
+            .topmenu ul li a {
+                border-right: none;
+            }
+        }
+        @media all and (max-width: 1025px) {
+            .top_inner {
+                text-align: center;
+            }
+            .top_inner .rightblock {
+                float: none;
+                padding-top: 25px;
+            }
+        }
+        @media all and (max-width: 991px) {
+            .topmenu {
+                margin-bottom: 0px;
+            }
+            #block-search-inner-mobile {
+                display: block;
+                margin-bottom: 15px;
+            }
+        }
+
+        @media all and (max-width: 600px) {
+            .topmenu .burger{
+                display: block;
+            }
+            .topmenu .burger .cross{
+                display: none;
+            }
+
+            .topmenu ul{
+                display: none;
+            }
+
+            .topmenu ul li{
+                display: block;
+                text-align: center;
+                padding: 3px 0;
+            }
+        }
+
+        @media all and (max-width: 500px) {
+            #top_wrapper2 .topforms .search_wrapper, #top_wrapper .topforms .search_wrapper {
+                width:93%;
+            }
+            #top_wrapper2 .topforms .search_wrapper input[type=text], #top_wrapper .topforms .search_wrapper input[type=text] {
+                width: 70%;
+                padding: 0 0 0 40px;
+                font-size: 12px;
+            }
+            #top_wrapper2 .topforms .search_wrapper button, #top_wrapper .topforms .search_wrapper button {
+                width: 30%;
+                font-size: 12px;
+                height: 36px;
+            }
+            .center {
+                width: auto;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="/assets/dist/css/top.min.css?1652156213" media="print" onload="this.media='all'">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+
+        
+    
+
+    <meta name="yandex-verification" content="437a621b4829bcae"/>
+    <!-- start TL head script -->
+        <script>
+        window.onload = function () {
+            (function (w) {
+                var q = [
+                    ['setContext', 'TL-INT-xn--80apjjbbgbn2a0b.xn--p1ai', 'ru']
+                ];
+                var t = w.travelline = (w.travelline || {}), ti = t.integration = (t.integration || {});
+                ti.__cq = ti.__cq ? ti.__cq.concat(q) : q;
+                if (!ti.__loader) {
+                    ti.__loader = true;
+                    var d = w.document, p = d.location.protocol, s = d.createElement('script');
+                    s.type = 'text/javascript';
+                    s.async = true;
+                    s.src = (p == 'https:' ? p : 'http:') + '//ibe.tlintegration.com/integration/loader.js';
+                    (d.getElementsByTagName('head')[0] || d.getElementsByTagName('body')[0]).appendChild(s);
+                }
+            })(window);
+        }
+    </script>
+    <!-- end TL head script -->
+
+</head>
+<body >
+
+<div id="container">
+    
+
+
+<div id="top_wrapper">
+    <script>
+        setTimeout(function () {
+            if (document.getElementById('top_wrapper')) {
+                document.getElementById('top_wrapper').setAttribute('style', 'background: url("/spp17/images/back1.jpg") top center no-repeat; background-size: auto 100%;');
+            }
+        }, 2000);
+    </script>
+    <div class="top">
+        <div class="top_inner">
+            <div class="center">
+                                <span class="logo"><img loading="lazy" style="width: 149px; height: 46px;" src="/images/svg/logo.svg"
+                                        alt="Сочи по плану"></span>
+                <div class="title">
+                    <h1><span>СПЛАНИРУЙТЕ ВЕСЬ ОТДЫХ НА ОДНОМ САЙТЕ</span></h1>
+                                            <ul class="menu">
+                                                            <li><a href="/static/o-proekte/">О Нас</a></li>
+                                                                                        <li><a href="/contact-us/">Связаться с нами</a></li>
+                                <li><a href="#leave_a_request_form" id="leave_a_request">Оставить заявку</a></li>
+                                                                                    <!--<li style="color:white;">Реклама на сайте</li>-->
+                                                        <!--<li><a href="/static/reklama-na-sayte/">Реклама на сайте</a></li>-->
+                                                                                    <!--<li style="color:white;">Разместить свой объект</li>-->
+                                                        <!--<li><a href="/newobject/">Разместить свой объект</a></li>-->
+                                                    </ul>
+                    </div> <!-- Закрывает title -->
+                    <div class="rightblock">
+                        <div class="social" style="position: relative">
+                            <div class="profile">
+                                                                    
+                                                            </div>
+
+                            
+                            
+                            
+                            
+                            <!---->
+                            
+                            
+                            
+                            
+                            
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+
+            <div class="topmenu">
+                <div class="center">
+                    <div class="burger">
+                        <button class="hamburger" style="width: 100%;">&#9776;</button>
+                        <!--<button class="cross">&#735;</button>-->
+                    </div>
+                    <ul>
+                                                    <li>Главная</li>
+                                                                            <li><a href="/hotel/">Где остановиться</a></li>
+                                                                            <li><a href="/eating/">Найти отель</a></li>
+                                                                            <li><a href="/excursion/">Экскурсии</a></li>
+                                                                        <!--
+                        <li>Туры в Сочи</li>
+                                            <li><a href="/static/tury-v-sochi/">Туры в Сочи</a></li>
+                    -->                                                                            <li><a href="/sight/">Достопримечательности</a></li>
+                                                                            <li><a href="/blog/">Блог Сочи</a></li>
+                                                <!--
+                        <li>Видео</li>
+                                            <li><a href="/video/">Видео</a></li>
+                    -->                    </ul>
+                </div>
+
+                                            </div>
+                            <!-- start TL Search form script -->
+                <div id="block-search-inner-mobile">
+                    <div id="tl-search-form-inner-mobile" class="tl-container-inner-mobile">
+                        <a href="http://www.travelline.ru/products/tl-hotel/" rel="nofollow">система онлайн-бронирования</a>
+                    </div>
+                </div>
+                <script>
+                    setTimeout(function () {
+
+                        (function (w) {
+                            var q = [
+                                ['setContext', 'TL-INT-xn--80apjjbbgbn2a0b.xn--p1ai', 'ru'],
+                                ['embed', 'search-form', {container: 'tl-search-form-inner'}],
+                                ['embed', 'search-form', {container: 'tl-search-form-inner-mobile'}]
+                            ];
+                            var t = w.travelline = (w.travelline || {}), ti = t.integration = (t.integration || {});
+                            ti.__cq = ti.__cq ? ti.__cq.concat(q) : q;
+                            if (!ti.__loader) {
+                                ti.__loader = true;
+                                var d = w.document, p = d.location.protocol, s = d.createElement('script');
+                                s.type = 'text/javascript';
+                                s.async = true;
+                                s.src = (p == 'https:' ? p : 'http:') + '//ibe.tlintegration.com/integration/loader.js';
+                                (d.getElementsByTagName('head')[0] || d.getElementsByTagName('body')[0]).appendChild(s);
+                            }
+                        })(window);
+                        (function () {
+                            function ReplaceIframeCss() {
+                                var styles = document.styleSheets;
+                                for (var indexFile = styles.length - 1; indexFile >= 0; indexFile--) {
+                                    try {
+                                        var fileRules = styles[indexFile].cssRules;
+                                        for (var indexRule = fileRules.length - 1; indexRule >= 0; indexRule--) {
+                                            var rule = fileRules[indexRule];
+                                            if ((rule.type == 1)
+                                                && (rule.selectorText.indexOf('iframe') != -1)
+                                                && (rule.selectorText.indexOf('iframe#') == -1)
+                                                && (rule.selectorText.indexOf('iframe.') == -1)) {
+                                                rule.selectorText = rule.selectorText.replace("iframe", "iframe:not([id*='tlFrame'])");
+                                            }
+                                        }
+                                    } catch (error) {
+                                    }
+                                }
+                            };
+                            ReplaceIframeCss();
+                        })(window);
+                    }, 3000);
+                </script>
+                        <div class="topforms">
+                <div class="center">
+                    <a class="favorites" href="/favour/">
+                        <i class="img_svg img_f005"></i> Избранное
+                        <!--<sup class="question"><img  loading="lazy" alt="Вопросы" src="/spp17/images/question.png"></sup> zzz-->
+                    </a>
+                    <a class="last" href="/viewed/">Недавно просмотренное</a>
+                    <!--<a href="/search/" class="newsearch">Начать новый поиск</a>-->
+                    <div class="search_wrapper">
+                        <form action="/txtsearch/" method="get" style="position: relative">
+                            <i class="img_svg img_f031" style="position: absolute; top: 3px; left: 10px;"></i>
+                            <input type="text" name="q" value="" placeholder="Поиск по словам">
+                            <button type="submit">Искать</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+                    <div class="center">
+                <div class="center_text">
+                    <i class="img_svg img_f041"></i> Выбирайте и бронируйте лучшие гостиницы и<br>отели в сочи!<br>
+                                        <!-- start TL Search form script -->
+                    <div id="block-search-main">
+                        <script>
+                            setTimeout(function () {
+                                $('#block-search-main').html('<div id="tl-search-form-main" class="tl-container-main"><a href="http://www.travelline.ru/products/tl-hotel/" rel="nofollow">система онлайн-бронирования</a></div>');
+                                (function (w) {
+                                    var q = [
+                                        ['setContext', 'TL-INT-xn--80apjjbbgbn2a0b.xn--p1ai', 'ru'],
+                                        ['embed', 'search-form', {container: 'tl-search-form-main'}]
+                                    ];
+                                    var t = w.travelline = (w.travelline || {}), ti = t.integration = (t.integration || {});
+                                    ti.__cq = ti.__cq ? ti.__cq.concat(q) : q;
+                                    if (!ti.__loader) {
+                                        ti.__loader = true;
+                                        var d = w.document, p = d.location.protocol, s = d.createElement('script');
+                                        s.type = 'text/javascript';
+                                        s.async = true;
+                                        s.src = (p == 'https:' ? p : 'http:') + '//ibe.tlintegration.com/integration/loader.js';
+                                        (d.getElementsByTagName('head')[0] || d.getElementsByTagName('body')[0]).appendChild(s);
+                                    }
+                                })(window);
+                                (function () {
+                                    function ReplaceIframeCss() {
+                                        var styles = document.styleSheets;
+                                        for (var indexFile = styles.length - 1; indexFile >= 0; indexFile--) {
+                                            try {
+                                                var fileRules = styles[indexFile].cssRules;
+                                                for (var indexRule = fileRules.length - 1; indexRule >= 0; indexRule--) {
+                                                    var rule = fileRules[indexRule];
+                                                    if ((rule.type == 1)
+                                                        && (rule.selectorText.indexOf('iframe') != -1)
+                                                        && (rule.selectorText.indexOf('iframe#') == -1)
+                                                        && (rule.selectorText.indexOf('iframe.') == -1)) {
+                                                        rule.selectorText = rule.selectorText.replace("iframe", "iframe:not([id*='tlFrame'])");
+                                                    }
+                                                }
+                                            } catch (error) {
+                                            }
+                                        }
+                                    };
+                                    ReplaceIframeCss();
+                                })(window);
+                            }, 3000);
+                        </script>
+                    </div>
+                </div>
+                <div class="second_menu">
+                    <ul>
+                        <li><a href="/hotel/"><span><i class="img_svg img_f022"></i></span><span>Гостиницы<br>отели</span></a></li>
+                        <li><a href="/eating/"><span><i class="img_svg img_f023"></i></span><span>рестораны<br>кафе</span></a></li>
+                        <li><a href="/excursion/"><span><i class="img_svg img_f024"></i></span><span>экскурсии</span></a></li>
+                        <!--<li><a href="/static/tury-v-sochi/"><span><img  loading="lazy" alt="Горящие туры" src="/spp17/images/r-04.png"></span><span>горящие туры</span></a></li>
+                        <li><a href="/static/bilety-na-meropriyatiya/"><span><img  loading="lazy" alt="Билеты на мероприятия" src="/spp17/images/r-05.png"></span><span>билеты на мероприятия</span></a></li>-->
+                        <li><a href="/districts/"><span><i class="img_svg img_f025"></i></span><span>районы сочи</span></a></li>
+                                                <li><a href="/blog/"><span><i class="img_svg img_f027"></i></span><span>блог о сочи</span></a></li>
+                    </ul>
+                </div>
+            </div>
+                    </div>
+</div>
+    <div>
+<div id="main">
+    <div class="center2">
+        <div id="cont_wrap_search">
+            
+<div id="searchform" class="content search_full green"><div class="tabs_wrapper">
+            <div class="tabs_name">
+
+            
+                                                                            <a href="#" class="active" data-id="eating">Найти отель</a>
+                                                                <a href="#" data-id="excursion">Экскурсии</a>
+                                                                <a href="#" data-id="sight">Достопримечательности</a>
+                                    </div>
+        <div class="tabs_content">
+        <div class="active">
+                        <script>
+    window.onload = function () {
+        $(function () {
+            $('.facil ul li label').on('click', function () {
+                if ($(this).hasClass('active')) {
+                    $(this).removeClass('active');
+                    $(this).parent().find('input').removeAttr('checked');
+                } else {
+                    $(this).addClass('active');
+                    $(this).parent().find('input').attr('checked', true);
+                }
+            });
+            var min =100;
+            var max =4000;
+            $(".myslider").slider({
+                min: min,
+                max: max,
+                range: true,
+                values: [min, max],
+                stop: function (event, ui) {
+                    $(event.target).parent().find("input.frominp").val($(event.target).slider("values", 0));
+                    $(event.target).parent().find("input.toinp").val($(event.target).slider("values", 1));
+                    $(event.target).parent().find("#price_changed").val(1);
+                },
+                slide: function (event, ui) {
+                    $(event.target).parent().find("input.frominp").val($(event.target).slider("values", 0));
+                    $(event.target).parent().find("input.toinp").val($(event.target).slider("values", 1));
+                    $(event.target).parent().find("#price_changed").val(1);
+                }
+            });
+            $(".stepslider").slider({
+                value: 10,
+                min: 0,
+                max: 24,
+                step: 1,
+                range: true,
+                values: [0, 24],
+                stop: function (event, ui) {
+                    $(event.target).parent().find("input.fromtime").val($(event.target).slider("values", 0) + ':00');
+                    $(event.target).parent().find("input.totime").val($(event.target).slider("values", 1) + ':00');
+                    $(event.target).parent().find("#time_changed").val(1);
+                },
+                slide: function (event, ui) {
+                    $(event.target).parent().find("input.fromtime").val($(event.target).slider("values", 0) + ':00');
+                    $(event.target).parent().find("input.totime").val($(event.target).slider("values", 1) + ':00');
+                    $(event.target).parent().find("#time_changed").val(1);
+                }
+            });
+
+            $('#kithcen').change(function () {
+                var kithcen = $('#kithcen :selected').val();
+                var div = $(this).parents('.select_wrapper');
+                $(div).find('input#select2').val(kithcen);
+            });
+            $('#cafecat').change(function () {
+                var cafecat = $('#cafecat :selected').val();
+                var div = $(this).parents('.select_wrapper');
+                $(div).find('input#select1').val(cafecat);
+            });
+            $('#district').change(function () {
+                var distr = $('#district :selected').val();
+                var div = $(this).parents('.select_wrapper');
+                $(div).find('input#select7').val(distr);
+            });
+            $('#punkt').change(function () {
+                var punkt = $('#punkt :selected').val();
+                var div = $(this).parents('.select_wrapper');
+                $(div).find('input#select4').val(punkt);
+            });
+
+            $('#rsml').on('click', function () {
+                $('.full').slideDown('fast');
+                $('.small_search .reset').css('display', 'none');
+                $('#sml,#rsml').css('display', 'none');
+                return false;
+            });
+
+            $('.full .rash').on('click', function () {
+                $('.full').slideUp('fast');
+                $('.full .check').removeClass('active');
+                $('.full input[type=checkbox]').removeAttr('checked');
+
+                $('.small_search .reset').css('display', 'block');
+                $('#sml,#rsml').css('display', 'block');
+
+                $("html,body").scrollTop($("#formeat").offset().top);
+                return false;
+            });
+
+            $('a.reset').on('click', function () {
+                var $slider = $(".myslider");
+                $slider.slider("values", 0, min);
+                $slider.slider("values", 1, max);
+
+                $("input.frominp").val(min);
+                $("input.toinp").val(max);
+
+                var $tslider = $(".stepslider");
+                $tslider.slider("values", 0, 0);
+                $tslider.slider("values", 1, 24);
+
+                $("input.fromtime").val('00:00');
+                $("input.totime").val('24:00');
+                $('.stars ul li label').removeClass('active');
+                $('.stars input:radio').removeAttr('checked');
+
+                $('.select input[type=hidden]').val('');
+                $('.select .slct').text('Не важно');
+
+                $('input#select2').val('');
+                $('input#select4').val('');
+                $('input#select1').val('');
+                $('#kithcen').val('');
+                $('#punkt').val('');
+                $('#cafecat').val('');
+
+                $('input:checkbox#f0').removeAttr('checked');
+                $('input:checkbox#f1').removeAttr('checked');
+
+                $('.full .check').removeClass('active');
+                $('.full input[type=checkbox]').removeAttr('checked');
+                return false;
+            });
+
+            $(window).resize(function () {
+                var slider1 = $('#toslider1');
+                var p11 = $('#tolabel1');
+                var p12 = $('#to1');
+                var slider2 = $('#toslider2');
+                var p21 = $('#tolabel2');
+                var p22 = $('#to2');
+
+                if ($("#formeat").width() < 609) {
+                    slider1.insertAfter(p12);
+                } else {
+                    slider1.insertBefore(p11);
+                }
+
+                if ($("#formeat").width() < 552) {
+                    slider2.insertAfter(p22);
+                } else {
+                    slider2.insertBefore(p21);
+                }
+            });
+
+            $(document).ready(function () {
+                var slider1 = $('#toslider1');
+                var p11 = $('#tolabel1');
+                var p12 = $('#to1');
+                var slider2 = $('#toslider2');
+                var p21 = $('#tolabel2');
+                var p22 = $('#to2');
+
+                if ($("#formeat").width() < 609) {
+                    slider1.insertAfter(p12);
+                } else {
+                    slider1.insertBefore(p11);
+                }
+
+                if ($("#formeat").width() < 552) {
+                    slider2.insertAfter(p22);
+                } else {
+                    slider2.insertBefore(p21);
+                }
+            });
+        });
+    }
+</script>
+<script src="https://c459.travelpayouts.com/content?trs=378103&shmarker=596745.xn__80apjjbbgbn2a0b_xn__p1ai/_MMC_W&region=5580_%D0%A1%D0%BE%D1%87%D0%B8&header=yes&headertext=%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%B5%20%D0%BE%D1%82%D0%B5%D0%BB%D0%B8%20%D0%A1%D0%BE%D1%87%D0%B8&rating=1&number=30&hotelkind=Hotel%2CGuesthouse%2CCottages_and_Houses%2CVillas_and_Bungalows&powered_by=false&promo_id=7240&erid=2VtzqwtzefV" charset="utf-8"></script>
+        </div>
+    </div>
+</div>
+</div>
+        </div>
+
+        <div class="rightbar" style="margin-bottom:20px">
+            <script>
+    window.onload = function () {
+        function banmetrika(id) {
+            yaCounter37665780.reachGoal('rightBanner' + id);
+        }
+    }
+</script>
+<div class="rekblock"><img  loading="lazy" alt="Отель с бассейном  <br>  в центре Адлера" src="/images/cache/jpg/e00b84992b168a7186e332b46945b838.jpg" /><div class="after"><div>Отель с бассейном  <br>  в центре Адлера<p><a href="/bannerclick/?id=4&link=https%3A%2F%2Fgkkiparis.ru" class="btn button" style="font-weight: bold; font-size: 20px;" target="_blank" onclick="banmetrika(1)" rel="nofollow">Читать подробнее</a></p></div></div></div><div class="rekblock"><img  loading="lazy" alt="Спа-отель 'Грейс Калипсо' на Красной поляне  <br> " src="/uploads/banners/amd-201205-120837-0152-hdr-min.JPG" /><div class="after"><div>Спа-отель "Грейс Калипсо" на Красной поляне  <br> <p><a href="/bannerclick/?id=20&link=https%3A%2F%2Fgrace-calipso.ru" class="btn button" style="font-weight: bold; font-size: 20px;" target="_blank" onclick="banmetrika(2)" rel="nofollow">Читать подробнее</a></p></div></div></div><div class="rekblock"><object data="" type="application/x-shockwave-flash" width="278" height="0">
+                <param name="movie" value="" />
+                <param name="quality" value="high" />
+                <param name="menu" value="false" />
+                <param name="wmode" value="opaque" />
+            </object></div>        </div>
+        <div class="clearfix"></div>
+
+        <div class="rightbar" >
+            <script>
+    window.onload = function () {
+        function banmetrika(id) {
+            yaCounter37665780.reachGoal('rightBanner' + id);
+        }
+    }
+</script>
+<div class="rekblock"><img  loading="lazy" alt="Отдых по системе  <br>  'Все включено'" src="/images/cache/jpg/bc778f597e5f4297beb51f2e6fe9b554.jpg" /><div class="after"><div>Отдых по системе  <br>  "Все включено"<p><a href="/bannerclick/?id=2&link=https%3A%2F%2Farli-adler.com%2Fall-inclusive.html" class="btn button" style="font-weight: bold; font-size: 20px;" target="_blank" onclick="banmetrika(3)" rel="nofollow">Читать подробнее</a></p></div></div></div>        </div>
+
+        <div id="cont_wrap_calctur">
+    <div class="content calc blue">
+        <div class="title"><i class="img_svg img_f002"></i> Калькулятор туриста</div>
+        <div class="content_text">
+            <div class="left">
+                <div class="col">
+                    <label for="nas">Населенный пункт</label>
+
+                    <div class="select_wrapper">
+                        <select id="nas">
+                            <option value="">Выбрать</option>
+                                                            <option value="7">Адлер</option>
+                                                            <option value="16">Красная Поляна</option>
+                                                            <option value="6390">Сириус   </option>
+                                                            <option value="5">Сочи</option>
+                                                            <option value="6309">Эсто-cадок</option>
+                                                    </select>
+                        <input type="hidden" id="select4_town" name="town"/>
+                    </div>
+                    <label for="pitan">Тип питания</label>
+
+                    <div class="select_wrapper">
+                        <select id="pitan">
+                            <option value="">Выбрать</option>
+                                                            <option value="ресторан">ресторан</option>
+                                                            <option value="кафе">кафе</option>
+                                                            <option value="быстрое питание">быстрое питание</option>
+                                                            <option value="караоке-клуб">караоке-клуб</option>
+                                                            <option value="банкетный зал">банкетный зал</option>
+                                                    </select>
+                        <input type="hidden" name="cafe_cat"/>
+                    </div>
+                </div>
+                <div class="col">
+                    <label for="proj">Тип проживания</label>
+
+                    <div class="select_wrapper">
+                        <select id="proj">
+                            <option value="">Выбрать</option>
+                                                            <option value="Отель">Отель</option>
+                                                            <option value="Апартаменты">Апартаменты</option>
+                                                            <option value="Мини-гостиница">Мини-гостиница</option>
+                                                    </select>
+                        <input type="hidden" id="select4_hotel" name="hotelcat"/>
+                    </div>
+                    <div class="days"> <!-- col50 -->
+                        <label for="days">Количество дней</label>
+                        <div class="input_wrapper"><input class="onlynum" type="text" value="" id="days" placeholder="укажите кол-во" /></div>
+                    </div>
+                    <div class="peoples">
+                        <label for="peoples">Количество человек</label>
+                        <div class="input_wrapper"><input class="onlynum" type="text" value="" id="peoples" placeholder="укажите кол-во" /></div>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="sezon">
+                    <div class="title">Выбрать сезон</div>
+                    <input type="radio" name="sezon" id="zima" value="winter"><label for="zima"><i class="img_svg img_f033 img_sezons"></i><span
+                                class="txt">Зима</span></label>
+                    <input type="radio" name="sezon" id="vesna" value="spring"><label for="vesna"><i class="img_svg img_f034 img_sezons"></i><span
+                                class="txt">Весна</span></label>
+                    <input type="radio" name="sezon" id="leto" value="summer"><label for="leto"><i class="img_svg img_f035 img_sezons"></i><span
+                                class="txt">Лето</span></label>
+                    <input type="radio" name="sezon" id="osen" value="autumn"><label for="osen"><i class="img_svg img_f036 img_sezons"></i><span
+                                class="txt">Осень</span></label>
+                    <!--input type="hidden" name="sezon" value=""-->
+                </div>
+            </div>
+            <div class="right" style="padding-top: 8px;">
+                <div class="summ">
+                    <div class="title">Ваш примерный бюджет:</div>
+                    <div class="total"><span>0</span> рублей</div>
+                    <a href="#" class="button calc_calc">Расчитать бюджет</a>
+
+                    <div class="sub">*Примерный бюджет рассчитывается на основе усредненных данных<br>
+                        по ценам на указанный сезон.
+                    </div>
+                </div>
+                <a href="#" class="showrez show_calc">Показать результаты</a>
+            </div>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+</div>
+        <div class="clearfix"></div>
+    </div>
+    <div id="program">
+        <div class="center2">
+            
+                            <div class="rightbar">
+                    <div style="border: 2px solid rgba(255,255,255,0.7);" class="rekblock">
+                        <img  loading="lazy" alt="СПА-отель 5* 'Грейс Империал'  <br>  на Красной поляне" src="/images/cache/jpg/aa5068490cd0de3c6b6f064d1c847a7e.jpg">
+                        <div class="after">
+                            <div>
+                                СПА-отель 5* "Грейс Империал"  <br>  на Красной поляне                                <p>
+                                    <!--<a href="/bannerclick/?id=&link=" target="_blank" rel="nofollow" class="btn button" style="font-weight: bold; font-size: 20px;">Читать подробнее</a>-->
+                                    <a href="/bannerclick/?id=18&link=http://grace-imperial.com/" target="_blank" rel="nofollow" class="btn button" style="font-weight: bold; font-size: 20px;">Читать подробнее</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                        <div class="clearfix"></div>
+        </div>
+    </div>
+    <div class="center2">
+        <div id="cont_wrap_why">
+            <div class="content why">
+                <div class="image"><img  loading="lazy" alt="Почему мы" src="/images/cache/png/2a7ed2c4a98f3497a6f6f62f151afc43.png"></div>
+                <div class="text">
+                    <h2>Почему выбирают именно нас?</h2>
+                    <script async src="https://c11.travelpayouts.com/content?trs=378103&shmarker=596745.xn__80apjjbbgbn2a0b_xn__p1ai/_MMC_W&order=top&num=1&powered_by=false&widget_template=vertical&width=300&logo=true&widgetbar=false&nolistbutton=false&price=false&widgetbar_position=top&promo_id=1499&erid=2VtzqwE8vMY" charset="utf-8"></script>
+                </div>
+                <div class="clearfix"></div>
+            </div>
+        </div>
+        <div class="rightbar">
+            <script>
+    window.onload = function () {
+        function banmetrika(id) {
+            yaCounter37665780.reachGoal('rightBanner' + id);
+        }
+    }
+</script>
+<div class="rekblock"><img  loading="lazy" alt="Отель 'Наири'  <br>  в центре Сочи!" src="/images/cache/jpg/ef68ead1405d9ad18277b263dfcc427b.jpg" /><div class="after"><div>Отель "Наири"  <br>  в центре Сочи!<p><a href="/bannerclick/?id=8&link=https%3A%2F%2Fnairi-sochi.ru" class="btn button" style="font-weight: bold; font-size: 20px;" target="_blank" onclick="banmetrika(4)" rel="nofollow">Читать подробнее</a></p></div></div></div><div class="rekblock"><img  loading="lazy" alt="Самые вкусные хачапури и пицца  <br> Ресторан 'Арли'" src="/uploads/banners/5-3_1.JPG" /><div class="after"><div>Самые вкусные хачапури и пицца  <br> Ресторан "Арли"<p><a href="/bannerclick/?id=19&link=https%3A%2F%2Farli-adler.com%2Frestoran%2F" class="btn button" style="font-weight: bold; font-size: 20px;" target="_blank" onclick="banmetrika(5)" rel="nofollow">Читать подробнее</a></p></div></div></div>        </div>
+        <div class="clearfix"></div>
+        <div>
+            <div id="cont_wrap_where" style="display: inline-block;">
+                <div class="content tostop blue">
+                    <div class="inner scroll-pane">
+			            <a href="/hotel/">
+				            <div class="title"><i class="img_svg img_f049 img_cont_wrap_where"></i> <span>Где остановиться?</span></div>
+			            </a>
+                        <div class="text">
+                            <script async src="https://tp.media/content?trs=378103&shmarker=596745.xn__80apjjbbgbn2a0b_xn__p1ai/_MMC_W&locale=ru&destination=%D0%A1%D0%BE%D1%87%D0%B8&powered_by=false&color_button=%230f5de4&color_icons=%2311100F&color_focused=%237fe740&secondary=%23FFFFFF&dark=%2311100f&light=%23FFFFFF&special=%23C4C4C4&border_radius=5&plain=%22false%22&promo_id=8566&campaign_id=589" charset="utf-8"></script>
+<h3>Отдых в Сочи и Адлере: где лучше остановиться?</h3>
+                            <p>Долгожданный отдых можно легко испортить, если неправильно выбрать место для проживания или не позаботиться о его своевременном бронировании. Хорошие условия, невысокая цена и приемлемый сервис – вот, что ждёт среднестатистический турист от своего временного приюта. Реально ли отыскать отель,который бы максимально удовлетворял заявленным требованиям? Вполне.</p>
+                            <h3>Почему стоит выбрать для отдыха именно эти города?</h3>
+                            <p>Хорошо развитая инфраструктура и благоприятные климатические условия являются той самой причиной, по которой Сочи и Адлер могут составить достойную конкуренцию лучшим европейским курортам. И если Санкт-Петербург считается северной столицей России, то Сочи можно смело назвать южным «стольным градом» страны. Этот благословленный город всегда будет притягивать тысячи туристов не только со всей страны, но и стран Ближнего и даже Дальнего Зарубежья. Понятно, что всех будущих отдыхающих и путешественников волнует вопрос: где остановиться в Сочи и Адлере?</p>
+                        </div>
+                    </div>
+                    <div class="slider_wrapper"><div class="slider"><ul><li><img  loading="lazy" src="/uploads/amd-190712-151320-9896.JPG" alt="Отель 'Грейс Кипарис'"><div class="after"><a href="/hotel/kiparis_hotel/" class="fancybox">Отель "Грейс Кипарис"</a></div></li><li><img  loading="lazy" src="/uploads/amd-200707-102306-0534.JPG" alt="Отель 'Грейс Глобал Конгресс&СПА'"><div class="after"><a href="/hotel/grace-global/" class="fancybox">Отель "Грейс Глобал Конгресс&СПА"</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/005b8ef414229e0e5c2049e66ea74a09.jpg" alt="СПА-отель 'Грейс Империал'"><div class="after"><a href="/hotel/spa-otelj-greys-imperial-1/" class="fancybox">СПА-отель "Грейс Империал"</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/d047a7e385ef7fe7f450910764432bfc.jpg" alt="Отель 'Грейс Наири'"><div class="after"><a href="/hotel/nairi_hotel/" class="fancybox">Отель "Грейс Наири"</a></div></li><li><img  loading="lazy" src="/uploads/amd-210427-151911-0176-hdr.JPG" alt="Грейс Калифорния"><div class="after"><a href="/hotel/greys-kaliforniya/" class="fancybox">Грейс Калифорния</a></div></li><li><img  loading="lazy" src="/uploads/amd-200110-123629-3930-hdr.JPG" alt="Отель 'Грейс Времена Года'"><div class="after"><a href="/hotel/otelj-greys-vremena-goda/" class="fancybox">Отель "Грейс Времена Года"</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/70306e99dc6a7ff7e2375b8053b24a07.jpg" alt="Грейс Магнат"><div class="after"><a href="/hotel/greys-magnat/" class="fancybox">Грейс Магнат</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/1bd7fbaf8197c544f8b82357f2d515d8.jpg" alt="Грейс Калипсо"><div class="after"><a href="/hotel/greys-kalipso/" class="fancybox">Грейс Калипсо</a></div></li><li><img  loading="lazy" src="/uploads/amd-210215-125216-0620-hdr.JPG" alt="Отель Грейс Горизонт"><div class="after"><a href="/hotel/greys-gorizont/" class="fancybox">Отель Грейс Горизонт</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/55e7c9ddf58f3d509e2b45f541c016cb.jpg" alt="СПА-отель 'Грейс Арли'"><div class="after"><a href="/hotel/arli/" class="fancybox">СПА-отель "Грейс Арли"</a></div></li><li><img  loading="lazy" src="/uploads/amd-210420-114149-0541-hdr.JPG" alt="Отель Грейс Дубай"><div class="after"><a href="/hotel/dubai_hotel_2/" class="fancybox">Отель Грейс Дубай</a></div></li></ul></div><a href="#" class="toleft"><i class="img_svg img_f039 img_f_strelka_1"></i></a><a href="#" class="toright"><i class="img_svg img_f040 img_f_strelka_1"></i></a></div>                </div>
+                <div class="content toeat green">
+                    <div class="inner scroll-pane">
+			            <a href="/eating/" >
+				            <div class="title"><i class="img_svg img_f003 img_cont_wrap_where"></i> <span>Где поесть?</span></div>
+			            </a>
+                        <div class="text">
+                            <script src="https://c11.travelpayouts.com/content?trs=378103&shmarker=596745.xn__80apjjbbgbn2a0b_xn__p1ai/_MMC_W&type=experience&experiences=27065%2C20902%2C31533&order=top&num=3&powered_by=false&widget_template=horizontal-list&width=100%25&logo=true&notitle=false&nolistbutton=false&widgetbar=false&widgetbar_position=top&promo_id=4222&erid=2VtzqwQsMqL" charset="utf-8"></script>
+<h3>Особенности питания в курортных городах</h3>
+                            <p>Город Сочи нельзя назвать чересчур дешёвым, но это обстоятельство совершенно не отпугивает туристов, ведь теперь отдых в заморских странах обходится гораздо дороже. По крайней мере, в курортных городах очень трудно остаться голодным, так как совершенно необязательно питаться в дорогом ресторане, тратя нелишние «грошики» на усладу собственных рецепторов и желудка, ибо существуют и другие варианты.</p>
+                            <h3>Питание в кафе</h3>
+                            <p>Не нужно бояться за свой кошелёк, ведь кафе Сочи представлены в широком ассортименте: есть большие и маленькие, дорогие и дешёвые, «забегаловки» и почти рестораны. Они буквально «натыканы» по всему городу, но основная их масса сосредоточена на побережье. Оно и понятно, уставшие и изрядно проголодавшиеся туристы предпочитают подкрепиться недалеко от места их отдыха. Есть ли смысл идти куда-то в центр, если в нескольких метрах от пляжа имеется приличное заведение общепита? </p>
+                            <p> Ведь кафе есть даже на территории пляжа, что очень удобно для тех, кто не желает из-за подобных пустяков прерывать свой долгожданный отдых. В таких кафе можно заказать и первое блюдо, и что-нибудь мясное или рыбное. Особым спросом пользуется традиционный в этих местах шашлык и люля-кебаб. Рыбные блюда, всевозможные салаты, выпечка и прохладительные напитки – это то, что будет востребовано среди отдыхающих всегда.</p>
+                        </div>
+                    </div>
+                    <div class="slider_wrapper"><div class="slider"><ul><li><img  loading="lazy" src="/images/cache/jpg/6d6fa0e5755d305553dcc0f44519d719.jpg" alt="Кипарис"><div class="after"><a href="/eating/banketnyy-zal-kiparis/" class="fancybox">Кипарис</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/74985754dbe90e56eee5df5f7dc687d9.jpg" alt="Империал"><div class="after"><a href="/eating/restoran-imperial/" class="fancybox">Империал</a></div></li><li><img  loading="lazy" src="/uploads/amd-200110-125948-4101-hdr.JPG" alt="Времена Года"><div class="after"><a href="/eating/kafe-vremena-goda/" class="fancybox">Времена Года</a></div></li><li><img  loading="lazy" src="/uploads/amd-200702-164619-0017-hdr.JPG" alt="Наири"><div class="after"><a href="/eating/kafe-nairi/" class="fancybox">Наири</a></div></li><li><img  loading="lazy" src="/uploads/amd-200707-074548-0020-hdr.JPG" alt="Глобал"><div class="after"><a href="/eating/global/" class="fancybox">Глобал</a></div></li><li><img  loading="lazy" src="/uploads/img_9611.JPG" alt="Арли"><div class="after"><a href="/eating/arli-restoran/" class="fancybox">Арли</a></div></li></ul></div><a href="#" class="toleft"><i class="img_svg img_f039 img_f_strelka_1"></i></a><a href="#" class="toright"><i class="img_svg img_f040 img_f_strelka_1"></i></a></div>                </div>
+                <div class="content eks blue">
+                    <div class="inner scroll-pane">
+			            <a href="/excursion/">
+				            <div class="title"><i class="img_svg img_f004 img_cont_wrap_where"></i> <span>Экскурсии</span></div>
+			            </a>
+                        <div class="text">
+                            <script src="https://c21.travelpayouts.com/content?trs=378103&shmarker=596745.xn__80apjjbbgbn2a0b_xn__p1ai/_MMC_W&city=104&locale=ru&powered_by=false&limit=3&pages=4&width=100&topbar=&lead_text=%22true%22&disable_logo=%22true%22&transparent=false&no_borders=true&horizontal=false&show_top=false&all_btn=true&promo_id=1500&erid=2VtzqwhCRLX" charset="utf-8"></script>
+<h3>Как развлечься в Сочи?</h3>
+                            <p>Деньки отпуска, отведённые на отдых, тают очень быстро. Можно посвятить их бесконечному лежанию на пляже и купанию в море, а можно провести их с пользой, совместив полезное с приятным. Не всегда южное солнышко радует отдыхающих своими ласковыми лучами, вот именно в это неподходящее для получения загара время есть смысл заказывать экскурсии и всячески развлекаться.</p>
+                            <h3>Разнообразие экскурсионных программ</h3>
+                            <p>Что только не предлагают туристические компании, организующие экскурсии, лишь бы стабильный поток туристов никогда не иссякал! Приехать в Сочи, чтобы вволю поплавать и получить бронзовый загар – этого слишком мало для полноценного и незабываемого отдыха. Если планируется поездка в этот курортный город, то следует заранее узнать обо всех местных достопримечательностях и туристических тропах, дабы иметь возможность не только поправить своё здоровье, но и культурно отдохнуть. Экскурсии в Сочи 2018, цены на которые могут и приятно порадовать, и немного огорошить, настолько разноплановы, что всякому отдыхающему хочется побывать везде. Но нельзя объять необъятное, поэтому каждый должен выбирать для себя то, что ему по-настоящему мило.</p>
+                        </div>
+                    </div>
+                    <div class="slider_wrapper"><div class="slider"><ul><li><img  loading="lazy" src="/images/cache/jpg/b3993d72ce38c8504ccdcecf74089a83.jpg" alt="Новый Афон + Гагра + Пицунда + Сухум"><div class="after"><a href="/excursion/novyy-afon-gagra-pitsunda-suhum/" class="fancybox">Новый Афон + Гагра + Пицунда + Сухум</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/b200b77a75515114a420934e4ae35ec4.jpg" alt="Конные прогулки"><div class="after"><a href="/excursion/progulki-na-loshadyah/" class="fancybox">Конные прогулки</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/aadf84c279633e346f5be6d025bf4a26.jpg" alt="Квадро-тур"><div class="after"><a href="/excursion/progulka-na-kvadrotsiklah-v-sochi/" class="fancybox">Квадро-тур</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/f6ed0176094517e25f949e0cadb52027.jpg" alt="Джип-тур по Абхазии"><div class="after"><a href="/excursion/puteshestvie-po-abhazii-na-vnedorozhnikah/" class="fancybox">Джип-тур по Абхазии</a></div></li></ul></div><a href="#" class="toleft"><i class="img_svg img_f039 img_f_strelka_1"></i></a><a href="#" class="toright"><i class="img_svg img_f040 img_f_strelka_1"></i></a></div>                </div>
+                <div class="content dost green">
+                    <div class="inner scroll-pane">
+			            <a href="/sight/">
+				            <div class="title"><img  loading="lazy" alt="Достопримечательности" src="/spp17/images/dost.png"> <span>Достопримечательности</span></div>
+			            </a>
+                        <div class="text">
+                            <script async src="https://c11.travelpayouts.com/content?trs=378103&shmarker=596745.xn__80apjjbbgbn2a0b_xn__p1ai/_MMC_W&type=experience&city=%D0%A1%D0%BE%D1%87%D0%B8&citytag=23648&order=top&num=3&widget_template=horizontal&width=100%25&logo=true&notitle=false&nolistbutton=false&price=false&widgetbar=false&widgetbar_position=top&powered_by=false&promo_id=4217&erid=2VtzqwQttif" charset="utf-8"></script>
+<h3>Некоторые природные, культурные и спортивные достопримечательности Сочи и Адлера</h3>
+                            <p>Курортный город Сочи по-своему уникален и в нём есть на что посмотреть. Это достопримечательность всей страны, щедро награждённая мягким климатом, живописными местами и неподражаемым природным комплексом. У этого города множество символов, а Ротонда является одним из них. Она представляет собой высокохудожественное архитектурное сооружение, расположенное в акватории порта. Но не Ротондой единой жив турист...</p>
+                            <h3>Культурное наследие</h3>
+                            <p>Все любители живописи, приехавшие на отдых в Сочи, могут не только купаться, загорать и всячески развлекаться. Им всегда доступен для посещения Художественный музей, где можно посмотреть картины, написанные кистью великого художника-мориниста Айвазовского, а также творения других не менее знаменитых русских живописцев. Иногда в музее устраиваются выставки современных художников, поэтому у каждого отдыхающего есть шанс оказаться на интересном мероприятии, способном напитать духовно каждого.</p>
+                        </div>
+                    </div>
+                    <div class="slider_wrapper"><div class="slider"><ul><li><img  loading="lazy" src="/images/cache/jpg/d661f1d4e6453b34ac4c6f7ca2cb7dba.jpg" alt="Памятник Прометею"><div class="after"><a href="/sight/pamyatnik-prometeyu/" class="fancybox">Памятник Прометею</a></div></li><li><img  loading="lazy" src="/uploads/yupsharskiy-kanon.JPG" alt="Юпшарский каньон"><div class="after"><a href="/sight/yupsharskiy-kanjon/" class="fancybox">Юпшарский каньон</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/e75ba8fd6d58bcbff6d2f2ec4b77cdd8.jpg" alt="гора Ахун"><div class="after"><a href="/sight/g-ahun/" class="fancybox">гора Ахун</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/ff1fe3f12915ae2ff0c7dbcd0d627d63.jpg" alt="Гегский водопад"><div class="after"><a href="/sight/gegskiy-vodopad/" class="fancybox">Гегский водопад</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/42e6372da99d00557083a0773abca3f8.jpg" alt="Храм Иоанна Златоуста"><div class="after"><a href="/sight/hram-ioanna-zlatousta/" class="fancybox">Храм Иоанна Златоуста</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/ad1019a3656a2dda90d792afb50179fa.jpg" alt="Часовня и источник Святого Василиски"><div class="after"><a href="/sight/chasovnya-i-istochnik-svyatogo-vasiliski/" class="fancybox">Часовня и источник Святого Василиски</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/d18190e79eb61f7dd4997cb06ca785f2.jpg" alt="Этнографический музей в Лазаревском"><div class="after"><a href="/sight/ekskursiya-po-etnograficheskomu-muzeyu-v-lazarevskom/" class="fancybox">Этнографический музей в Лазаревском</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/781fa173cbbd60ab32f5736ab09c78dc.jpg" alt="Дендрарий"><div class="after"><a href="/sight/dendrariy/" class="fancybox">Дендрарий</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/165fb3c00f9f92776e8aaa7bd969d04f.jpg" alt="Уникальное тюльпановое дерево"><div class="after"><a href="/sight/unikaljnoe-tyuljpanovoe-derevo/" class="fancybox">Уникальное тюльпановое дерево</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/8ecf54962f054ebb10ca15507ed3248f.jpg" alt="Сталинская дача в Сочи"><div class="after"><a href="/sight/stalinskaya-dacha-v-sochi/" class="fancybox">Сталинская дача в Сочи</a></div></li><li><img  loading="lazy" src="/images/cache/jpg/de0719e430b709227eb87f09ca78b842.jpg" alt="Сухум"><div class="after"><a href="/sight/suhum/" class="fancybox">Сухум</a></div></li></ul></div><a href="#" class="toleft"><i class="img_svg img_f039 img_f_strelka_1"></i></a><a href="#" class="toright"><i class="img_svg img_f040 img_f_strelka_1"></i></a></div>                </div>
+	            <div class="in-subscribe">
+	                
+	            </div>
+            </div>
+            <div class="rightbar wback" style="display: inline-block;">
+                    <div class="werek" style="color: white;">мы рекомендуем</div>
+                        <div class="rightbar wback">
+    <div class="title">
+        Где остановиться    </div>
+        <div class="slider-boxHotel">
+        <div class='slidewrapperHotel' data-current=0>
+                                                                                                            <div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-190712-151320-9896.JPG" alt="Отель 'Грейс Кипарис'"><div class="after"><div>"Отель "Грейс Кипарис""<p><a href="/hotel/kiparis_hotel/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-200707-102306-0534.JPG" alt="Отель 'Грейс Глобал Конгресс&СПА'"><div class="after"><div>"Отель "Грейс Глобал Конгресс&СПА""<p><a href="/hotel/grace-global/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/234720b624b60236e36955dd696546a0.jpg" alt="СПА-отель 'Грейс Империал'"><div class="after"><div>"СПА-отель "Грейс Империал""<p><a href="/hotel/spa-otelj-greys-imperial-1/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/b5e2a718b921dad24c6ef9c7b67e8d64.jpg" alt="Отель 'Грейс Наири'"><div class="after"><div>"Отель "Грейс Наири""<p><a href="/hotel/nairi_hotel/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div><div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-210427-151911-0176-hdr.JPG" alt="Грейс Калифорния"><div class="after"><div>"Грейс Калифорния"<p><a href="/hotel/greys-kaliforniya/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-200110-123629-3930-hdr.JPG" alt="Отель 'Грейс Времена Года'"><div class="after"><div>"Отель "Грейс Времена Года""<p><a href="/hotel/otelj-greys-vremena-goda/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/731481edc182099ab4c9130688d11c19.jpg" alt="Грейс Магнат"><div class="after"><div>"Грейс Магнат"<p><a href="/hotel/greys-magnat/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/812f343b38560db68074d3f7a3abfdf9.jpg" alt="Грейс Калипсо"><div class="after"><div>"Грейс Калипсо"<p><a href="/hotel/greys-kalipso/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div><div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-210215-125216-0620-hdr.JPG" alt="Отель Грейс Горизонт"><div class="after"><div>"Отель Грейс Горизонт"<p><a href="/hotel/greys-gorizont/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/38e6192b58bbdcf0e063f170972d09a9.jpg" alt="СПА-отель 'Грейс Арли'"><div class="after"><div>"СПА-отель "Грейс Арли""<p><a href="/hotel/arli/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-210420-114149-0541-hdr.JPG" alt="Отель Грейс Дубай"><div class="after"><div>"Отель Грейс Дубай"<p><a href="/hotel/dubai_hotel_2/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div>                                </div>
+                            </div>
+                        </div>
+                                                                        <div class="rightbar wback">
+    <div class="title">
+        Где поесть    </div>
+                            <div class="slider-boxEating">
+                <div class='slidewrapperEating' data-current=0>
+                                                                                                        <div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/d2d1176288b8fb2a089613976bd4d2dc.jpg" alt="Кипарис"><div class="after"><div>"Кипарис"<p><a href="/eating/banketnyy-zal-kiparis/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/b058fdcf772d4f0d892b8e9788ec6924.jpg" alt="Империал"><div class="after"><div>"Империал"<p><a href="/eating/restoran-imperial/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-200110-125948-4101-hdr.JPG" alt="Времена Года"><div class="after"><div>"Времена Года"<p><a href="/eating/kafe-vremena-goda/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-200702-164619-0017-hdr.JPG" alt="Наири"><div class="after"><div>"Наири"<p><a href="/eating/kafe-nairi/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div><div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/amd-200707-074548-0020-hdr.JPG" alt="Глобал"><div class="after"><div>"Глобал"<p><a href="/eating/global/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/img_9611.JPG" alt="Арли"><div class="after"><div>"Арли"<p><a href="/eating/arli-restoran/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div>                                </div>
+                            </div>
+                        </div>
+                                                                        <div class="rightbar wback">
+    <div class="title">
+        Экскурсии    </div>
+                                                        <div class="slider-boxExc">
+                        <div class='slidewrapperExcursion' data-current=0>
+                                                                                            <div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/fe768940c4424c1f7aab3df8b98782cb.jpg" alt="Новый Афон + Гагра + Пицунда + Сухум"><div class="after"><div>"Новый Афон + Гагра + Пицунда + Сухум"<p><a href="/excursion/novyy-afon-gagra-pitsunda-suhum/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/83f7a5bf9dc42f12ce67ba4594873eb9.jpg" alt="Конные прогулки"><div class="after"><div>"Конные прогулки"<p><a href="/excursion/progulki-na-loshadyah/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/4c4340dd7e53eaa01c6ca53316c42bc9.jpg" alt="Квадро-тур"><div class="after"><div>"Квадро-тур"<p><a href="/excursion/progulka-na-kvadrotsiklah-v-sochi/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/9f5c9d4fbc0bbacf9178c0f0e8d465f2.jpg" alt="Джип-тур по Абхазии"><div class="after"><div>"Джип-тур по Абхазии"<p><a href="/excursion/puteshestvie-po-abhazii-na-vnedorozhnikah/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div>                                </div>
+                            </div>
+                        </div>
+                                                                        <div class="rightbar wback">
+    <div class="title">
+        Достопримечательности    </div>
+                                                                                            <div class="slider-boxSight">
+                                <div class='slidewrapperSight' data-current=0>
+                                                                        <div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/bb4a50041e55b5631c91fe20ca9f0356.jpg" alt="Памятник Прометею"><div class="after"><div>"Памятник Прометею"<p><a href="/sight/pamyatnik-prometeyu/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/uploads/yupsharskiy-kanon.JPG" alt="Юпшарский каньон"><div class="after"><div>"Юпшарский каньон"<p><a href="/sight/yupsharskiy-kanjon/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/815c802bb4b21ace82b0ebe9d88915b5.jpg" alt="гора Ахун"><div class="after"><div>"гора Ахун"<p><a href="/sight/g-ahun/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/108df07171cad4e211eb484f50bc7fe3.jpg" alt="Гегский водопад"><div class="after"><div>"Гегский водопад"<p><a href="/sight/gegskiy-vodopad/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div><div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/96e199e1ab34d6d43b8860e3207bac9a.jpg" alt="Храм Иоанна Златоуста"><div class="after"><div>"Храм Иоанна Златоуста"<p><a href="/sight/hram-ioanna-zlatousta/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/6dfd71b879a6bc5f04e43c0943e2aec6.jpg" alt="Часовня и источник Святого Василиски"><div class="after"><div>"Часовня и источник Святого Василиски"<p><a href="/sight/chasovnya-i-istochnik-svyatogo-vasiliski/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/f9c5f6b6f32f0427cdbe1b283abf2c3c.jpg" alt="Этнографический музей в Лазаревском"><div class="after"><div>"Этнографический музей в Лазаревском"<p><a href="/sight/ekskursiya-po-etnograficheskomu-muzeyu-v-lazarevskom/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/873ef4c8f83b8d8a92c7026d087d3e44.jpg" alt="Дендрарий"><div class="after"><div>"Дендрарий"<p><a href="/sight/dendrariy/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div><div class="divsld"><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/c17d234cedd38a7b18a1c1e82332e160.jpg" alt="Уникальное тюльпановое дерево"><div class="after"><div>"Уникальное тюльпановое дерево"<p><a href="/sight/unikaljnoe-tyuljpanovoe-derevo/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/6739f30bf2d2580c5e76e79590bca705.jpg" alt="Сталинская дача в Сочи"><div class="after"><div>"Сталинская дача в Сочи"<p><a href="/sight/stalinskaya-dacha-v-sochi/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div><div class="rekblock2" style="width: 161px; height: 238px;"><img  loading="lazy" src="/images/cache/jpg/58756fa641e22407d9252c2d8a3df295.jpg" alt="Сухум"><div class="after"><div>"Сухум"<p><a href="/sight/suhum/" class="btn button" style="font-weight: bold; font-size: 15px;">Читать подробнее</a></p></div></div></div></div>                                </div>
+                            </div>
+                        </div>
+                                                                        	        </div>
+        </div>
+        <div class="clearfix"></div>
+        <div class="sochi">
+            <h2>ПОЧЕМУ ЛУЧШЕ ОТДЫХАТЬ В СОЧИ, А НЕ ЗА ГРАНИЦЕЙ?</h2>
+            <div class="slider_wrapper">
+                <div class="slider">
+                    <ul>
+                        <li>
+                            <div class="left">
+                                <div class="title" style="margin-left: auto; margin-right: auto;">
+                                    <span><img  loading="lazy" alt="Минусы отдыха зарубежом" src="/spp17/images/minus.png"></span>
+                                    <span>Минусы отдыха за рубежом</span>
+                                </div>
+                                <div class="text">
+                                    <ul style="text-shadow: 1px 1px white;">
+                                        <li><i class="img_svg img_f017 img_minus_zarubeg"></i>
+                                            <span>ОФОРМЛЕНИЕ ЗАГРАНПАСПОРТОВ И ВИЗ</span><br>
+                                            Долгая и утомительная процедура документов способна не только омрачить отпуск, но и вовсе
+                                            его отложить, если выяснится, что были допущены какие-то ошибки.
+                                        </li>
+                                        <li><i class="img_svg img_f017 img_minus_zarubeg"></i>
+                                            <span>НЕСТАБИЛЬНАЯ ОБСТАНОВКА</span><br>
+                                            Сложная политическая и социальная обстановка в популярных у российских туристов странах –
+                                            ставит под удар спокойный отдых по плану
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="right">
+                                <div class="title" style="margin-left: auto; margin-right: auto;">
+                                    <span>
+                                        <img  loading="lazy" alt="Плюсы отдыха в Сочи" src="/spp17/images/plus.png"></span>
+                                    <span>плюсы отдыха в сочи</span>
+                                </div>
+                                <div class="text">
+                                    <ul style="text-shadow: 1px 1px white;">
+                                        <li><i class="img_svg img_f014 img_minus_zarubeg"></i>
+                                            <span>ОТСУТСТВИЕ ВИЗ И ЗАГРАНПАСПОРТОВ</span><br>
+                                            Не нужно тратить время на оформление дополнительных документов и стоять в утомительных
+                                            очередях. Ваше желание поехать в Сочи ничем не ограниченно
+                                        </li>
+                                        <li><i class="img_svg img_f014 img_minus_zarubeg"></i>
+                                            <span>В СОЧИ ВСЕ СВОЕ И ЗНАКОМОЕ</span><br>
+                                            Здесь все говорят по-русски и у Вас нет трудностей при общении с персоналом отеля или в
+                                            процессе шопинга и экскурсий. Вам не нужно искать пункты обмена валюты, Вы спокойно
+                                            пользуетесь пластиковыми картами своего банка
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="left">
+                                <div class="title" style="margin-left: auto; margin-right: auto;">
+                                    <span>
+                                        <img  loading="lazy" alt="Минусы отдыха зарубежом" src="/spp17/images/minus.png">
+                                    </span>
+                                    <span>Минусы отдыха за рубежом</span>
+                                </div>
+                                <div class="text">
+                                    <ul style="text-shadow: 1px 1px white;">
+                                        <li><span>МНОГО ВСЕГО УСЛОЖНЯЮЩЕГО ОТДЫХ</span><br>
+                                            Незнакомый язык. Сложно переключиться на иностранные деньги. Регулярно приходится искать
+                                            пункты обмена валюты и высчитывать, какую сумму обменять в этот раз.
+                                        </li>
+                                        <li><span>ЦЕНЫ В ИНОСТРАННОЙ ВАЛЮТЕ</span><br>
+                                            К сожалению, колебания курса валют отрицательно сказываются на покупательской способности россиян. Что делать? Тратить деньги в той валюте, в какой их зарабатываешь.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="right">
+                                <div class="title" style="margin-left: auto; margin-right: auto;">
+                                    <span><img  loading="lazy" alt="Плюсы отдыха в Сочи" src="/spp17/images/plus.png"></span>
+                                    <span>плюсы отдыха в сочи</span>
+                                </div>
+                                <div class="text">
+                                    <ul style="text-shadow: 1px 1px white;">
+                                        <li><span>УНИКАЛЬНОЕ РАСПОЛОЖЕНИЕ КУРОРТА</span><br>
+                                            Сочи – это самые северные в мире субтропики. Приезжайте сюда летом, чтобы позагорать на
+                                            пляже и зимой, чтобы кататься на лыжах
+                                        </li>
+                                        <li><span>МОЖНО ДОБРАТЬСЯ ЛЮБЫМ УДОБНЫМ СПОСОБОМ. РАЗВИТАЯ ИНФРАСТРУКТУРА</span><br>
+                                            К Вашим услугам: самолеты, поезда и автобусы. Автомобилисты оценят новые дороги, а морской порт Сочи  – самый большой  пассажирский порт на Черном море.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="left">
+                                <div class="title" style="margin-left: auto; margin-right: auto;">
+                                    <span><img  loading="lazy" alt="Минусы отдыха зарубежом" src="/spp17/images/minus.png"></span>
+                                    <span>Минусы отдыха за рубежом</span>
+                                </div>
+                                <div class="text">
+                                    <ul style="text-shadow: 1px 1px white;">
+                                        <li><span>НЕПРОЗРАЧНАЯ СИСТЕМА МЕДИЦИНСКОГО СТРАХОВАНИЯ</span><br>
+                                            Мы хотим всегда быть уверены в том, что нам придут на помощь в трудной ситуации. Сложная система медицинского страхования за рубежом оставляет много места для сомнений.
+                                        </li>
+                                        <li><span>ЭКЗОТИЧЕСКИЕ БОЛЕЗНИ И ОПАСНЫЕ ИНФЕКЦИИ</span><br>
+                                            Против большинства болезней, с которыми можно встретиться за рубежом, прививок вообще не существует. Стоит ли так рисковать?
+                                        </li>
+                                        <li><span>ОСОБЕННОСТИ ЗАКОНОВ, О КОТОРЫХ ТУРИСТ МОЖЕТ НЕ ЗНАТЬ</span><br>
+                                            Игнорирование правил отдыха в некоторых странах грозит отдыхающим тюремным заключением, а в отдельных случаях — и смертной казнью!
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="right">
+                                <div class="title" style="margin-left: auto; margin-right: auto;">
+                                    <span><img  loading="lazy" alt="Плюсы отдыха в Сочи" src="/spp17/images/plus.png"></span>
+                                    <span>плюсы отдыха в сочи</span>
+                                </div>
+                                <div class="text">
+                                    <ul style="text-shadow: 1px 1px white;">
+                                        <li><span>ПРОГУЛКА ПО ОЛИМПИЙСКОЙ ДЕРЕВНЕ</span><br>
+                                            Окунуться в олимпийскую историю теперь может каждый, достаточно приехать в Сочи и доехать до горного курорта «Роза Хутор» или до Олимпийского парка
+                                        </li>
+                                        <li><span>РАЗНООБРАЗИЕ ВИДОВ ОТДЫХА НА ЛЮБОЙ ВКУС И БЮДЖЕТ</span><br>
+                                            Помимо пляжного отдыха, Вас ждут горнолыжные трассы международного класса, турпоходы, альпинизм, виндсерфинг, конные маршруты, рафтинг, полеты на воздушном шаре и многое другое.
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+	                </ul>
+	            </div>
+                <a href="#" class="toleft inactive" data-jcarouselcontrol="true"><i class="img_svg img_f039 img_f_strelka_1"></i></a>
+                <a href="#" class="toright inactive" data-jcarouselcontrol="true"><i class="img_svg img_f040 img_f_strelka_1"></i></a>
+                <div class="controls"></div>
+	        </div>
+	        <div class="clearfix"></div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+</div>
+<script>
+    window.onload = function () {
+        $(".show_calc").hide();
+    }
+</script>
+    <div class="container-partner"></div>
+    <script>
+        window.onload = function () {
+            $(document).ready(function () {
+                setTimeout(function () {
+                    $.post('/ajax/partners.php', {
+                        partners: [{"name":"\u041e\u0442\u0435\u043b\u044c \u0413\u0440\u0435\u0439\u0441 \u0410\u0440\u043b\u0438","image":"\/uploads\/arli-kopiya.png","link":"https:\/\/arli-adler.com\/"},{"name":"\u0413\u043e\u0441\u0442\u0438\u043d\u0438\u0447\u043d\u044b\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 \u0413\u0440\u0435\u0439\u0441 \u041a\u0438\u043f\u0430\u0440\u0438\u0441","image":"\/uploads\/kiparis1.png","link":"https:\/\/gkkiparis.ru"},{"name":"\u0421\u043f\u0430-\u043e\u0442\u0435\u043b\u044c \u0413\u0440\u0435\u0439\u0441 \u0418\u043c\u043f\u0435\u0440\u0438\u0430\u043b","image":"\/uploads\/imperial1.png","link":"https:\/\/www.grace-imperial.com\/"},{"name":"AdlerFood - \u0414\u043e\u0441\u0442\u0430\u0432\u043a\u0430 \u0435\u0434\u044b","image":"\/uploads\/bezymyannyy.png","link":"https:\/\/adlerfood.ru\/"},{"name":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d \u0418\u043c\u043f\u0435\u0440\u0438\u0430\u043b","image":"\/uploads\/imperial-restautant-logo.png","link":"https:\/\/rest-imperial.com\/"},{"name":"\u041a\u0430\u0440\u0430\u043e\u043a\u0435-\u043a\u043b\u0443\u0431 \u0410\u043b\u0438\u0431\u0438","image":"\/uploads\/logo-alibi-novyy.jpeg","link":"https:\/\/karaoke-adler.ru\/"},{"name":"\u041e\u0442\u0435\u043b\u044c \"\u0413\u0440\u0435\u0439\u0441 \u041e\u0434\u0438\u043d \u041a\u043e\u043d\u0433\u0440\u0435\u0441\u0441\"","image":"\/uploads\/odin-kopiya.png","link":"https:\/\/grace-odin.ru\/"},{"name":"\u041e\u0442\u0435\u043b\u044c \"\u0413\u0440\u0435\u0439\u0441 \u0413\u043b\u043e\u0431\u0430\u043b \u041a\u043e\u043d\u0433\u0440\u0435\u0441\u0441 & \u0421\u041f\u0410\"","image":"\/uploads\/global1.png","link":"https:\/\/grace-global.ru\/"},{"name":"\u041e\u0442\u0435\u043b\u044c \"\u0413\u0440\u0435\u0439\u0441 \u041d\u0430\u0438\u0440\u0438\"","image":"\/uploads\/nairi-kopiya.png","link":"https:\/\/nairi-sochi.ru\/"},{"name":"\u041e\u0442\u0435\u043b\u044c \"\u0413\u0440\u0435\u0439\u0441 \u0412\u0440\u0435\u043c\u0435\u043d\u0430 \u0433\u043e\u0434\u0430\"","image":"\/uploads\/vremena-goda-logo-gorizontaljnyy.png","link":"https:\/\/grace-vremena.ru\/"},{"name":"\u041b\u0435\u0442\u043d\u0435\u0435 \u043a\u0430\u0444\u0435 \"\u041a\u0438\u043f\u0430\u0440\u0438\u0441\"","image":"\/uploads\/grace-lounge-bar-horizon.png","link":"https:\/\/gkkiparis.ru\/restoran\/"},{"name":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d \"\u0410\u0440\u043b\u0438\"","image":"\/uploads\/restoran-logo16.png","link":"https:\/\/arli-adler.com\/restoran\/"}]                    }, function (data) {
+                        $('.container-partner').html(data);
+                        //console.log(data);
+                    });
+                }, 2000);
+            });
+        }
+    </script>
+
+<div class="plan">
+    <div class="center">
+                    <span class="logo"><img loading="lazy" style="width:220px"  alt="Сочи по плану" src="/images/svg/logo.svg"></span>
+                <div class="text">
+            спланируйте весь отдых<br>
+            на одном сайте!
+        </div>
+        <a href="#getprogram" class="selvar">Подобрать программу</a>
+    </div>
+</div>
+<div class="read">
+    <div class="center2">
+        <div class="col3">
+            <img loading="lazy" alt="Читать о районах Сочи" src="/images/cache/jpg/8532128a515ef67b1c274774ee7d2dfd.jpg">
+
+            <div class="after">
+                <a href="/districts/">
+                    Читать о районах Сочи
+                </a>
+            </div>
+        </div>
+        <div class="col3">
+            <img loading="lazy" alt="Смотреть все видео о Сочи" src="/images/cache/jpg/93d47eda2fd07c2d92298aa31123b3b8.jpg">
+
+            <div class="after">
+                <a href="/static/video/">
+                    <img loading="lazy" alt="Видео" src="/images/cache/png/6e23e28585f220e0c4cef80693c8520a.png"><br>
+                    Смотреть все видео
+                </a>
+            </div>
+        </div>
+        <div class="col3">
+            <img loading="lazy" alt="Достопримечательности Сочи" src="/images/cache/jpg/b1f80c92fa4a3c055efb13c961fd5256.jpg">
+
+            <div class="after">
+                <a href="/sight/">
+                    Достопримечательности Сочи
+                </a>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+</div>
+
+<div class="bottommenu">
+    <div class="center">
+        <ul>
+                            <li>Главная</li>
+                                        <li><a href="/hotel/">Где остановиться</a></li>
+                                        <li><a href="/eating/">Найти отель</a></li>
+                                        <li><a href="/excursion/">Экскурсии</a></li>
+                                                                <li><a href="/districts/">Районы Сочи</a></li>
+                                        <li><a href="/blog/">Блог Сочи</a></li>
+                    </ul>
+    </div>
+</div>
+<div class="footer" id="footer_new" >
+    <div class="center">
+        <div class="topfoot">
+            <div class="title">
+                <ul class="menu">
+                                            <li><a href="/static/o-proekte/">О Нас</a></li>
+                                                                <li><a href="/contact-us/">Связаться с нами</a></li>
+                                    </ul>
+            </div>
+            <div class="rightblock">
+                <div class="profile">
+                                            
+                                        <!--<a href="/hotelier/login/" title="Войти в личный кабинет владельца отеля">Войти как владелец отеля</a><br />-->
+                </div>
+
+                <div class="rightblock__hotelier">
+                                    </div>
+<!--                <p>П о д е л и т ь с я:</p>-->
+<!--                <div id="yastatic_container">-->
+<!---->
+<!--                </div>-->
+<!--                <div class="ya-share2"-->
+<!--                     data-services="collections,vkontakte,facebook,odnoklassniki,moimir,gplus,twitter,viber,whatsapp,skype,telegram">-->
+<!--                </div>-->
+
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="left" id="leave_a_request_form">
+                <div class="title">
+                    Хотите получить программу идеального отдыха от “Грейс Групп”?<br>
+                    <span>Выберите интересующий Вас вид отдыха и отправьте нам заявку</span>
+                </div>
+                
+            </div>
+            <!-- VK Widget - сам скрипт находится в head, тут вызов -->
+            <div class="foot_right_comuniti">
+                <div id="vk_groups">
+                </div>
+                <div class="social">
+                    
+                    
+                    
+                    <!---->
+                    
+                    
+                    
+                    
+                    
+                </div>
+            </div>
+        </div>
+        <div class="footer__copyright">
+            <p>Copyright &copy; 2015 -  2025 Сочи по плану</p>
+        </div>
+    </div>
+</div>
+<div itemscope itemtype="http://schema.org/Organization">
+    <meta itemprop="name" content="Общество с ограниченной ответственностью «Управляющая компания «Сочи по плану»"/>
+    <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+        <meta itemprop="streetAddress" content="ул. Просвещения, д. 54, пом. 23"/>
+        <meta itemprop="postalCode" content="354340"/>
+        <meta itemprop="addressLocality" content="г. Сочи"/>
+        <meta itemprop="addressRegion" content="Краснодарский край"/>
+    </div>
+    <meta itemprop="telephone" content="+79284515656"/>
+    <meta itemprop="faxNumber" content="88622473787"/>
+    <meta itemprop="email" content="info@xn--80apjjbbgbn2a0b.xn--p1ai"/>
+    <meta itemprop="openingHours" content="Mo-Fr 09:00−18:00"/>
+</div>
+
+
+<script defer src="/assets/dist/js/footer.min.js?v=9ed7f739752b466eb0fb195999b3aea8"></script>
+<script>
+    setTimeout(function () {
+        if (document.getElementById('inner_page')) {
+            document.getElementById('inner_page').setAttribute('style', 'background: url("/spp17/images/innerback.jpg") center -740px repeat-y;');
+        }
+        if (document.getElementById('footer_new')) {
+            document.getElementById('footer_new').setAttribute('style', 'background: rgba(0, 0, 0, 0) url("/spp17/images/back4.jpg") no-repeat center;');
+        }
+        if (document.getElementById('main')) {
+            document.getElementById('main').setAttribute('style', 'background: rgba(0, 0, 0, 0) url("/images/cache/jpg/e9465b60521a9efe5f9255dd4cb4b833.jpg") repeat-y scroll center top;');
+        }
+    }, 1500);
+</script>
+    </div>
+
+<script>
+    window.onload = function () {
+        $('.changeVersion').click(function () {
+            $(this).toggleClass("toComputer");
+            if ($(this).hasClass("toComputer")) {
+                $(this).text("Мобильная версия");
+                $('head').append(' <meta name="viewport" content="width=1920px; initial-scale=1.0 user-scalable=yes; "/>');
+            } else {
+                $(this).text("Полная версия");
+                $('head').append('<meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0; "/>');
+            }
+        });
+    }
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сочи по плану - полный гид отдыха</title>
+  <meta name="description" content="Полный контент туристического портала Сочи по плану в новом продающем стиле: отели, еда, экскурсии и достопримечательности.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#top">Сочи по плану</a>
+      <nav class="nav">
+        <a href="#hotels">Где остановиться</a>
+        <a href="#eat">Где поесть</a>
+        <a href="#excursions">Экскурсии</a>
+        <a href="#sights">Достопримечательности</a>
+      </nav>
+      <a class="btn btn-light" href="#action">Оставить заявку</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="label warm">Туристический портал о Сочи</p>
+          <h1>СПЛАНИРУЙТЕ ВЕСЬ ОТДЫХ НА ОДНОМ САЙТЕ</h1>
+          <p class="lead">Выбирайте и бронируйте лучшие гостиницы и отели в Сочи, находите экскурсии и достопримечательности, рассчитывайте бюджет поездки.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#action">Подобрать программу</a>
+            <a class="btn btn-outline" href="#program">Читать о районах Сочи</a>
+          </div>
+        </div>
+        <div class="hero-gallery">
+          <img class="img-main" src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/e00b84992b168a7186e332b46945b838.jpg" alt="Отель с бассейном в центре Адлера">
+          <img class="img-side" src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/banners/amd-201205-120837-0152-hdr-min.JPG" alt="Спа-отель Грейс Калипсо">
+          <img class="img-side" src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/bc778f597e5f4297beb51f2e6fe9b554.jpg" alt="Все включено в Сочи">
+        </div>
+      </div>
+    </section>
+
+    <section id="program" class="section section-soft">
+      <div class="container calc-wrap">
+        <div>
+          <p class="label">Калькулятор туриста</p>
+          <h2>Рассчитайте примерный бюджет отдыха</h2>
+          <p class="section-text">Калькулятор работает по усредненным ценам на выбранный сезон. Выберите локацию, питание, тип проживания и параметры поездки.</p>
+        </div>
+        <form class="calc-form" id="budget-form">
+          <label>Населенный пункт
+            <select id="location" required>
+              <option value="">Выбрать</option>
+              <option value="adler">Адлер</option>
+              <option value="sochi">Сочи</option>
+              <option value="sirius">Сириус</option>
+              <option value="polyana">Красная Поляна</option>
+            </select>
+          </label>
+          <label>Тип питания
+            <select required>
+              <option value="">Выбрать</option>
+              <option>Ресторан</option>
+              <option>Кафе</option>
+              <option>Быстрое питание</option>
+              <option>Караоке-клуб</option>
+              <option>Банкетный зал</option>
+            </select>
+          </label>
+          <label>Тип проживания
+            <select id="stay" required>
+              <option value="">Выбрать</option>
+              <option value="hotel">Отель</option>
+              <option value="apart">Апартаменты</option>
+              <option value="mini">Мини-гостиница</option>
+            </select>
+          </label>
+          <label>Сезон
+            <select id="season" required>
+              <option value="">Выбрать</option>
+              <option value="winter">Зима</option>
+              <option value="spring">Весна</option>
+              <option value="summer">Лето</option>
+              <option value="autumn">Осень</option>
+            </select>
+          </label>
+          <label>Количество дней
+            <input id="days" type="number" min="1" max="31" value="7" required>
+          </label>
+          <label>Количество человек
+            <input id="people" type="number" min="1" max="20" value="2" required>
+          </label>
+          <button class="btn btn-primary" type="submit">Рассчитать бюджет</button>
+        </form>
+        <div class="budget-result" id="budget-result">Ваш примерный бюджет: <strong>0 рублей</strong></div>
+      </div>
+    </section>
+
+    <section class="section" id="hotels">
+      <div class="container">
+        <p class="label">Мы рекомендуем - где остановиться</p>
+        <h2>Отели и спа-комплексы</h2>
+        <div class="cards cards-4">
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-190712-151320-9896.JPG" alt="Грейс Кипарис"><div class="card-body"><h3>Отель "Грейс Кипарис"</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-200707-102306-0534.JPG" alt="Грейс Глобал"><div class="card-body"><h3>Отель "Грейс Глобал Конгресс&СПА"</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/005b8ef414229e0e5c2049e66ea74a09.jpg" alt="Грейс Империал"><div class="card-body"><h3>СПА-отель "Грейс Империал"</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/d047a7e385ef7fe7f450910764432bfc.jpg" alt="Грейс Наири"><div class="card-body"><h3>Отель "Грейс Наири"</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-210427-151915-9694-min.jpg" alt="Грейс Калифорния"><div class="card-body"><h3>Грейс Калифорния</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-201109-152127-0020.JPG" alt="Грейс Времена Года"><div class="card-body"><h3>Отель "Грейс Времена Года"</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-200708-160114-0434-min.jpg" alt="Грейс Магнат"><div class="card-body"><h3>Грейс Магнат</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-201205-120837-0152-hdr-min.JPG" alt="Грейс Калипсо"><div class="card-body"><h3>Грейс Калипсо</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-210311-103536-8050-min.jpg" alt="Грейс Горизонт"><div class="card-body"><h3>Отель Грейс Горизонт</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-210602-174931-0233-min.jpg" alt="Грейс Арли"><div class="card-body"><h3>СПА-отель "Грейс Арли"</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-220601-114457-0250-min.jpg" alt="Грейс Дубай"><div class="card-body"><h3>Отель Грейс Дубай</h3></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="eat">
+      <div class="container">
+        <p class="label">Где поесть</p>
+        <h2>Кафе и рестораны</h2>
+        <div class="cards cards-3">
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/6d6fa0e5755d305553dcc0f44519d719.jpg" alt="Кипарис"><div class="card-body"><h3>Кипарис</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/74985754dbe90e56eee5df5f7dc687d9.jpg" alt="Империал"><div class="card-body"><h3>Империал</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-200110-125948-4101-hdr.JPG" alt="Времена Года"><div class="card-body"><h3>Времена Года</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-200702-164619-0017-hdr.JPG" alt="Наири"><div class="card-body"><h3>Наири</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/amd-200707-074548-0020-hdr.JPG" alt="Глобал"><div class="card-body"><h3>Глобал</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/banners/5-3_1.JPG" alt="Арли"><div class="card-body"><h3>Арли</h3></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="excursions">
+      <div class="container">
+        <p class="label">Экскурсии</p>
+        <h2>Разноплановые маршруты</h2>
+        <div class="cards cards-4">
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/b3993d72ce38c8504ccdcecf74089a83.jpg" alt="Новый Афон + Гагра + Пицунда + Сухум"><div class="card-body"><h3>Новый Афон + Гагра + Пицунда + Сухум</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/b200b77a75515114a420934e4ae35ec4.jpg" alt="Конные прогулки"><div class="card-body"><h3>Конные прогулки</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/aadf84c279633e346f5be6d025bf4a26.jpg" alt="Квадро-тур"><div class="card-body"><h3>Квадро-тур</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/f6ed0176094517e25f949e0cadb52027.jpg" alt="Джип-тур по Абхазии"><div class="card-body"><h3>Джип-тур по Абхазии</h3></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="sights">
+      <div class="container">
+        <p class="label label-light">Достопримечательности</p>
+        <h2>Природные, культурные и исторические точки</h2>
+        <div class="cards cards-4">
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/d661f1d4e6453b34ac4c6f7ca2cb7dba.jpg" alt="Памятник Прометею"><div class="card-body"><h3>Памятник Прометею</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/uploads/yupsharskiy-kanon.JPG" alt="Юпшарский каньон"><div class="card-body"><h3>Юпшарский каньон</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/e75ba8fd6d58bcbff6d2f2ec4b77cdd8.jpg" alt="гора Ахун"><div class="card-body"><h3>Гора Ахун</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/ff1fe3f12915ae2ff0c7dbcd0d627d63.jpg" alt="Гегский водопад"><div class="card-body"><h3>Гегский водопад</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/42e6372da99d00557083a0773abca3f8.jpg" alt="Храм Иоанна Златоуста"><div class="card-body"><h3>Храм Иоанна Златоуста</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/ea56e4f7793f506ed4f476cc4f2fbd3a.jpg" alt="Часовня и источник Святого Василиски"><div class="card-body"><h3>Часовня и источник Святого Василиски</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/76733ac3e9102f9f77997595f3d48d53.jpg" alt="Этнографический музей"><div class="card-body"><h3>Этнографический музей в Лазаревском</h3></div></article>
+          <article class="card"><img src="https://xn--80apjjbbgbn2a0b.xn--p1ai/images/cache/jpg/fbaa8f05884b08cf8f340e4a22f69f37.jpg" alt="Сталинская дача"><div class="card-body"><h3>Сталинская дача в Сочи</h3></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <p class="label">Полезно знать</p>
+        <h2>Отдых в Сочи и Адлере: где лучше остановиться?</h2>
+        <p>Долгожданный отдых можно легко испортить, если неправильно выбрать место для проживания или не позаботиться о своевременном бронировании. Хорошие условия, невысокая цена и приемлемый сервис - вот, что ждет среднестатистический турист от своего временного приюта.</p>
+        <h3>Почему стоит выбрать для отдыха именно эти города?</h3>
+        <p>Хорошо развитая инфраструктура и благоприятные климатические условия позволяют Сочи и Адлеру конкурировать с лучшими курортами. Сочи по праву называют южной столицей страны: мягкий климат, море, горы и разнообразие форматов отдыха круглый год.</p>
+        <h3>Особенности питания в курортных городах</h3>
+        <p>В Сочи трудно остаться голодным: от пляжных кафе и быстрых перекусов до ресторанов с полноценным меню. Туристы чаще выбирают заведения рядом с побережьем, чтобы не терять время и получать максимум впечатлений от отдыха.</p>
+        <h3>Как развлечься в Сочи?</h3>
+        <p>Помимо пляжа и моря, стоит заранее выбрать экскурсии и культурные локации. Курорт предлагает десятки маршрутов: природные достопримечательности, исторические объекты, прогулки по олимпийским местам и активный отдых.</p>
+      </div>
+    </section>
+
+    <section class="section compare">
+      <div class="container compare-grid">
+        <div class="compare-card minus">
+          <h3>Минусы отдыха за рубежом</h3>
+          <ul>
+            <li>Оформление загранпаспортов и виз может затянуть подготовку к отпуску.</li>
+            <li>Нестабильная обстановка в ряде стран снижает предсказуемость поездки.</li>
+            <li>Валютные колебания повышают стоимость отдыха и усложняют расчеты.</li>
+            <li>Непрозрачная система медстрахования и незнакомые законы повышают риски.</li>
+          </ul>
+        </div>
+        <div class="compare-card plus">
+          <h3>Плюсы отдыха в Сочи</h3>
+          <ul>
+            <li>Без виз и загранпаспортов: поездка доступна сразу.</li>
+            <li>Все на русском языке и в привычной финансовой среде.</li>
+            <li>Уникальный курорт: море летом, горы и лыжи зимой.</li>
+            <li>Развитая инфраструктура: самолеты, поезда, автобусы, авто и морпорт.</li>
+            <li>Олимпийская деревня, спорт, турпоходы, рафтинг и маршруты на любой бюджет.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="action" class="section action">
+      <div class="container action-box">
+        <p class="label label-light">Финальный шаг</p>
+        <h2>Хотите программу идеального отдыха от "Грейс Групп"?</h2>
+        <p>Выберите интересующий вид отдыха и отправьте заявку. Мы предложим маршрут, проживание, питание и активности под ваш бюджет.</p>
+        <form class="lead-form" id="lead-form">
+          <input type="text" id="name" placeholder="Ваше имя" required>
+          <input type="tel" id="phone" placeholder="Телефон" required>
+          <button class="btn btn-light" type="submit">Получить программу</button>
+        </form>
+        <p class="form-note" id="form-note"></p>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-cta" href="#action">Подобрать программу</a>
+  <aside class="lead-widget" id="lead-widget" aria-live="polite">
+    <button class="lead-widget-toggle" id="lead-widget-toggle" type="button">Оставить заявку</button>
+    <div class="lead-widget-panel">
+      <button class="lead-widget-close" id="lead-widget-close" type="button" aria-label="Свернуть форму">×</button>
+      <p class="label">Быстрая заявка</p>
+      <h3>Подберем отдых в Сочи</h3>
+      <form class="lead-form lead-form-widget" id="lead-form-widget">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <button class="btn btn-primary" type="submit">Отправить</button>
+      </form>
+      <p class="form-note" id="form-note-widget"></p>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Copyright © 2015 - 2026 Сочи по плану</p>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>
